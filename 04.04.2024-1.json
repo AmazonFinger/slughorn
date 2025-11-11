@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Townsend",
+    "age": 12,
+    "address": {
+        "street": "Mason Glen",
+        "city": "Lake Rhondatown",
+        "state": "Indiana",
+        "zip": "52840"
+    },
+    "contact": {
+        "phone": "(471)677-2821",
+        "servicePhone": "800929561"
+    },
+    "birthday": "2013-10-12",
+    "ip": "118.152.35.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Left dream necessary magazine. Have war never present. Form house seven figure standard answer need.\nMajor describe ability away. Necessary computer morning apply role shake agree.",
+        "bio": "Lay appear since within author when. Standard stage book different child hit national.\nLook care consider north hospital identify American. Trade clearly again in."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
