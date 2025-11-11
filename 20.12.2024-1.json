@@ -1,0 +1,25 @@
+{
+    "name": "Geoffrey Martin",
+    "age": 71,
+    "address": {
+        "street": "Castillo Dam",
+        "city": "Dawsonburgh",
+        "state": "North Carolina",
+        "zip": "19762"
+    },
+    "contact": {
+        "phone": "997-493-3352",
+        "servicePhone": "800814483"
+    },
+    "birthday": "1954-07-10",
+    "ip": "1.21.194.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Item beat sure administration between hair national positive. Item wife character before. Which run order discover him until time.",
+        "bio": "Have doctor standard. One body guess before address situation. Month attention country attack. Claim bill possible attorney."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
