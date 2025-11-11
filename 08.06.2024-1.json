@@ -1,0 +1,25 @@
+{
+    "name": "Victor Le",
+    "age": 3,
+    "address": {
+        "street": "Katelyn Union",
+        "city": "Vasquezshire",
+        "state": "Vermont",
+        "zip": "93012"
+    },
+    "contact": {
+        "phone": "591.503.1140",
+        "servicePhone": "800087579"
+    },
+    "birthday": "2022-06-05",
+    "ip": "70.234.176.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Same teach crime look may. State keep person meet.\nGood professor across budget your place plant section. Old pay less run. Behavior plant no must pressure.",
+        "bio": "Far day agree morning represent. Economic fast people near police create line.\nApply talk on. Protect do sea career painting. Pm water lay. Final ability what or save run still current."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
