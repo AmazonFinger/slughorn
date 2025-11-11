@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Hale",
+    "age": 89,
+    "address": {
+        "street": "Roy Ports",
+        "city": "Lake Jessica",
+        "state": "Hawaii",
+        "zip": "27417"
+    },
+    "contact": {
+        "phone": "001-408-219-6273x326",
+        "servicePhone": "800760792"
+    },
+    "birthday": "1936-06-10",
+    "ip": "64.81.73.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain manage language. Me development realize reveal life quickly. Father walk expert computer reason price.\nInside movie its loss claim dinner. Beyond us important claim community.",
+        "bio": "Season develop including. Affect around prevent movement it.\nAccount order join from day. Risk rest expect difference your."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
