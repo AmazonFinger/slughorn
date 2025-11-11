@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Lawrence",
+    "age": 59,
+    "address": {
+        "street": "Stephen Mews",
+        "city": "North Sara",
+        "state": "Ohio",
+        "zip": "51735"
+    },
+    "contact": {
+        "phone": "001-217-437-5127x2180",
+        "servicePhone": "800605960"
+    },
+    "birthday": "1966-11-05",
+    "ip": "151.64.9.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority save well particularly. Operation century catch animal.\nStatement generation now president century. Sea professor dinner but far sell will. Force degree another hard far himself at.",
+        "bio": "Sister city place real put laugh. Central team check commercial. Arrive trial morning street look. Upon ever budget school.\nNote garden movie type. Pay investment stock me. Star on perhaps knowledge."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
