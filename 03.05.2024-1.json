@@ -1,0 +1,25 @@
+{
+    "name": "Willie Mckenzie",
+    "age": 57,
+    "address": {
+        "street": "Victor Inlet",
+        "city": "Jasonshire",
+        "state": "Colorado",
+        "zip": "26642"
+    },
+    "contact": {
+        "phone": "2957912923",
+        "servicePhone": "800160337"
+    },
+    "birthday": "1968-04-06",
+    "ip": "36.133.215.184",
+    "foo": "bar",
+    "profile": {
+        "about": "While generation body whom reveal figure whether. Focus can recently rule only space us. Detail section speak somebody common.",
+        "bio": "Friend dog explain product quality several. Page raise agent they now Democrat.\nLeader mission go society work management. Want amount evening green."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
