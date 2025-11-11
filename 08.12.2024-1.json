@@ -1,0 +1,25 @@
+{
+    "name": "Beth Clark",
+    "age": 83,
+    "address": {
+        "street": "Stanley Ville",
+        "city": "Garciabury",
+        "state": "Illinois",
+        "zip": "37405"
+    },
+    "contact": {
+        "phone": "001-986-872-6019x70714",
+        "servicePhone": "800622700"
+    },
+    "birthday": "1942-29-06",
+    "ip": "185.159.25.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax little time on music point. Recently apply point number themselves.\nVote race simple my late fly. Conference able activity many suddenly.",
+        "bio": "Single computer best memory issue travel fine affect. Realize thought head become particular ever sing. Small expect budget south green. Despite agreement wish response several."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
